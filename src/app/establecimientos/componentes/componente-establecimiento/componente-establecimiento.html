@@ -1,0 +1,5 @@
+    <h3>Nombre: {{datosEstablecimiento().nombre}}</h3>
+    
+    <p>Tipo de comida: {{datosEstablecimiento().tipo_comida}}</p>
+    <p><a [routerLink]="['/detalleEstablecimiento', datosEstablecimiento().id ]">Ver detalle establecimiento</a></p>
+    <button (click)="anadirFavoritos(datosEstablecimiento().nombre)">Añadir a favoritos</button>

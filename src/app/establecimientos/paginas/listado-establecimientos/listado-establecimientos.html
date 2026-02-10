@@ -1,0 +1,17 @@
+<h3>Listado establecimientos</h3>
+
+@for (establecimiento of establecimientos; track establecimiento.id){
+    <app-componente-establecimiento 
+        [datosEstablecimiento]="establecimiento" 
+        (anadidoFavorito)="gestionarFavorito($event)">
+    </app-componente-establecimiento>
+} @empty {
+    <p>No hay establecimientos</p>
+}
+
+<!--
+<p>Contador vale {{contador}}</p>
+<p>Contador Signal vale {{contadorSignal()}}</p>
+<p>Doble contador valre {{dobleContador()}}</p>
+<button (click)="incrementar()">Incrementar</button>
+-->
