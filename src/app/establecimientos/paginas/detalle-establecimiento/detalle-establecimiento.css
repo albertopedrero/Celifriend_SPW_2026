@@ -1,0 +1,24 @@
+mat-card{
+    margin: 2rem;
+}
+
+mat-icon {
+    margin-top: 0.5rem;
+}
+
+ul {
+    list-style-type: none;
+}
+
+mat-panel-title mat-icon{
+    margin-top: 0.1rem;
+}
+
+mat-card-actions{
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-around;
+}
+mat-card-actions mat-icon{
+    margin-top: -0.2rem;
+} 

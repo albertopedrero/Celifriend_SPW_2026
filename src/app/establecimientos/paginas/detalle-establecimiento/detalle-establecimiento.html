@@ -1,0 +1,41 @@
+@if (datosEstablecimiento(); as datos){
+
+
+    <mat-card appearance="outlined">
+        <mat-card-header>
+            <div mat-card-avatar><mat-icon>{{datos.avatar}}</mat-icon></div>
+            <mat-card-title> {{datos.nombre}}</mat-card-title>
+            <mat-card-subtitle>
+                <mat-chip-set aria-label="Fish selection">
+                    @for(comida of datos.tipo_comida; track comida){
+                        <mat-chip>{{comida}}</mat-chip>
+                    }
+                </mat-chip-set>
+
+            </mat-card-subtitle>
+        </mat-card-header>
+        <mat-card-content>
+            <ul>
+                <li><mat-icon aria-label="direccion">home</mat-icon> {{datos.direccion}} </li>
+                <li><mat-icon aria-label="telefono">phone_enabled</mat-icon> {{datos.telefono}}</li>
+                <li><mat-icon aria-label="web">link</mat-icon> {{datos.web}}</li>
+                <li><mat-icon aria-label="email">alternate_email</mat-icon> {{datos.email}}</li>
+            </ul>
+            <mat-expansion-panel >
+            <mat-expansion-panel-header>
+                <mat-panel-title> Opiniones</mat-panel-title>
+            </mat-expansion-panel-header>
+            @for(opinion of datos.opiniones; track opinion.usuario){
+                <p>{{opinion.usuario }} - {{opinion.comentario}}</p>
+            }
+            
+            </mat-expansion-panel>
+
+        </mat-card-content>
+        <mat-card-actions>
+            <button matButton (click)="toggleFavorito(datos.id)"><mat-icon>favorite</mat-icon>Añadir a favoritos</button>
+            <button matButton (click)="mostrarMapa(datos.coordenadas)"><mat-icon>map</mat-icon>Ver mapa</button>
+        </mat-card-actions>
+</mat-card>
+}
+

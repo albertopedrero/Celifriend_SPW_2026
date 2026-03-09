@@ -1,0 +1,19 @@
+
+<mat-nav-list>
+  @for (establecimiento of listadoEstablecimientos; track establecimiento.id) {
+    <a mat-list-item [routerLink]="['/detalleEstablecimiento', establecimiento.id]"> 
+      <mat-icon matListItemIcon>{{establecimiento.avatar}}</mat-icon>
+      {{establecimiento.nombre}}
+    </a>
+    <mat-divider></mat-divider>
+  }
+   @empty{
+    <p>No hay establecimientos</p>
+}
+</mat-nav-list>
+
+
+
+
+
+

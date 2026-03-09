@@ -1,0 +1,15 @@
+img {
+    max-width: 100%;
+}
+
+
+
+mat-grid-tile {
+    display: flex;
+    flex-direction: column;
+    background-color: red;
+}
+
+mat-icon {
+    font-size: 1.5rem;
+}

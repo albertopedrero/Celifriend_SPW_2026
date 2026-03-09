@@ -22,9 +22,11 @@
               {
                 "glob": "**/*",
                 "input": "public"
-              }
+              },
+              "src/assets/img"
             ],
             "styles": [
+              "src/material-theme.scss",
               "src/styles.css"
             ]
           },

@@ -1,0 +1,12 @@
+<img src="assets/img/inicio.png" alt=""/>
+<mat-nav-list>
+  @for (link of listPrincipal; track link) {
+    <a mat-list-item 
+      [routerLink]=link.url> 
+      <mat-icon matListItemIcon>{{link.icono}}</mat-icon>
+      <span matListItemTitle>{{link.nombre}}</span>
+    </a>
+      
+    <mat-divider></mat-divider>
+  }
+</mat-nav-list>
